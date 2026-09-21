@@ -1,11 +1,8 @@
-<img width="566" height="316" alt="image" src="https://github.com/user-attachments/assets/ec884bcf-b270-41fc-9e4a-66e07555f5eb" /># LoanScope — Loan Portfolio & Risk Analytics Dashboard
+#LoanScope — Loan Portfolio & Risk Analytics Dashboard
 
 A Power BI report that gives lending teams a consolidated, real-time view of loan portfolio health tracks funding, repayment, and risk (Good vs. Bad loans). 
 
-
-
 <img width="565" height="317" alt="LoanScope 1" src="https://github.com/user-attachments/assets/3d2d7b83-4f47-4c61-8e87-e30d1569eeaa" />
-
 
 <img width="566" height="316" alt="LoanScope 2" src="https://github.com/user-attachments/assets/e7dcac02-e8a1-4eed-9148-ff12b4d710e9" />
 
