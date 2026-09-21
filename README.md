@@ -1,4 +1,4 @@
-# LoanScope — Loan Portfolio & Risk Analytics Dashboard
+# LoanScope - Loan Portfolio & Risk Analytics Dashboard
 
 A Power BI report that gives lending teams a consolidated, real-time view of loan portfolio health tracks funding, repayment, and risk (Good vs. Bad loans). 
 
