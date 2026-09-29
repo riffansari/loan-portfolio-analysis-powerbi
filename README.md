@@ -48,9 +48,3 @@ In-report navigation buttons let users move between the Portfolio Summary and Ap
 Power BI Desktop
 
 Power Query
-
-
-
-
-
-(e.g. MIT — update as appropriate)
