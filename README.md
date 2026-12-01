@@ -196,8 +196,8 @@ loan-portfolio-analysis-powerbi/
 ├── loan-analysis.pbix            # Final report: data model, DAX measures, visuals
 ├── raw-data.csv                  # Source loan data
 ├── images                        # Dashboard screenshots
-    └── Portfolio-summary.png     
-    └── Application-overview.png
+    └── portfolio-summary.png     
+    └── applications-overview.png
 └── README.md
 ```
 
