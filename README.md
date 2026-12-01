@@ -73,18 +73,7 @@ Figures come from the dataset in this repo. Unless marked †, they can be repro
 
 ---
 
-## 🧱 Data Model & Workflow
-
-```mermaid
-flowchart LR
-    A["CSV loan file<br/>38,576 rows · 24 columns"] --> B["Power Query<br/>import + data types"]
-    B --> C["financial_loan<br/>+ Good vs Bad Loan column"]
-    C --> D["Date Table<br/>DAX CALENDAR on issue_date"]
-    C --> E["table_measures<br/>28 DAX measures"]
-    D --> E
-    E --> F["Visuals<br/>cards · donuts · charts · table"]
-    F --> G["2 report pages<br/>Slicers + navigation"]
-```
+## 🧱 Data Workflow
 
 1. **Import & prepare** the loan CSV with Power Query and set data types for text, whole-number, decimal and date columns.
 2. **Classify each loan** with a calculated column, `Good vs Bad Loan`: *Charged Off* is Bad, and *Fully Paid* or *Current* is Good.
