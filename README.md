@@ -1,4 +1,4 @@
-# Loan Portfolio Analysis Power Bi
+# Loan Portfolio Analysis - Power Bi
 
 An interactive loan portfolio analysis report built in Power BI. It loads a single loan dataset into a data model with 28 DAX measures and turns 38,576 loans into a self-service view of funding, repayment and risk, with every loan classified as Good or Bad.
 
