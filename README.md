@@ -193,8 +193,8 @@ bad_loan_per = CALCULATE( [total_loan_appl], financial_loan[Good vs Bad Loan] = 
 
 ```text
 loan-portfolio-analysis-powerbi/
-├── Loan Analysis.pbix            # Final report: data model, DAX measures, visuals
-├── Loan Analysis Raw Data.csv    # Source loan data
+├── loan-analysis.pbix            # Final report: data model, DAX measures, visuals
+├── raw-data.csv                  # Source loan data
 ├── images                        # Dashboard screenshots
     └── Portfolio-summary.png     
     └── Application-overview.png
