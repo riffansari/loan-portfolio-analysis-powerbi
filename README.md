@@ -8,8 +8,9 @@ An interactive loan portfolio analysis report built in Power BI. It loads a sing
 
 ## 📊 Dashboard Preview
 
-<img width="565" height="317" alt="portfolio-summary" src="https://github.com/user-attachments/assets/5d4753ce-3f2f-4822-843a-b05f7491c5d3" />
-<img width="566" height="316" alt="applications-overview" src="https://github.com/user-attachments/assets/93b7f4b4-eeda-486a-89c7-bb40c716d699" />
+                                                                  <img width="565" height="317" alt="portfolio-summary" src="https://github.com/user-attachments/assets/5d4753ce-3f2f-4822-843a-b05f7491c5d3" />
+                                                         
+                                                                 <img width="566" height="316" alt="applications-overview" src="https://github.com/user-attachments/assets/93b7f4b4-eeda-486a-89c7-bb40c716d699" />
 
 The report has two pages. **Portfolio Summary** shows the health of the loan book. **Applications Overview** shows who is borrowing and how demand is trending. State, Grade and Loan Status slicers let stakeholders explore the data without touching the underlying tables.
 
